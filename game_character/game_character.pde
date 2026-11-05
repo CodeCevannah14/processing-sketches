@@ -33,5 +33,8 @@ ellipse(195, 240, 20, 10); //used to make the curve of the mouth
 fill(255, 196, 231);
 ellipse(195, 236, 15, 10); //hides some of the other ellipse to create a mouth
 //Blush
-
+noStroke();
+fill(255, 126, 174);
+ellipse(155, 235, 30, 20);
+ellipse(235, 235, 30, 20);
 //Hat
