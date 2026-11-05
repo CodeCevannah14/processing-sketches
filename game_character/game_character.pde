@@ -11,11 +11,11 @@ ellipse(280, 230, 50, 50);     //two different arms
 ellipse(110, 230, 50, 50);
 //Feet
 fill(201, 10, 32);
-ellipse(150, 320, 40, 60);  //two different feet
-ellipse(230, 320, 40, 60);
+ellipse(150, 300, 40, 60);  //two different feet
+ellipse(240, 300, 40, 60);
 //Body
-fill(255, 196, 231);
-ellipse(110, 200, 200, 200);
+fill(255, 196, 231);       //will be alligned with both the feet and arms
+ellipse(195, 210, 180, 180);
 //Eyes
 
 //Mouth
