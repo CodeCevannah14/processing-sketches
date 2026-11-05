@@ -38,3 +38,8 @@ fill(255, 126, 174);
 ellipse(155, 235, 30, 20);
 ellipse(235, 235, 30, 20);
 //Hat
+stroke(255, 234, 113);
+strokeWeight(5);
+fill(252, 241, 176);  //make sure to change the filling for the hat
+line(125, 135, 270, 135);
+rect(140, 95, 115, 40);
