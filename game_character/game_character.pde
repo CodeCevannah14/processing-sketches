@@ -43,3 +43,4 @@ strokeWeight(5);
 fill(252, 241, 176);  //make sure to change the filling for the hat
 line(125, 135, 270, 135);
 rect(140, 95, 115, 40);
+save("game_character.png");
