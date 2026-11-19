@@ -1,13 +1,13 @@
 size(200, 200);
-background(72, 183, 237);
+background(95, 176, 255);
+fill(89, 170, 79);
 noStroke();
-fill(48, 152, 71); 
-rect(0, 140, 200, 60); //grass
-fill(126, 90, 34);
-rect(0, 160, 200, 40); //dirt
-stroke(252, 192, 23);
-strokeWeight(7);
+rect(0, 140, 200, 60);
+fill(129, 87, 18);
+rect(0, 160, 200, 40);
 noFill();
-ellipse(100, 60, 40, 40); //3 rings
+stroke(247, 205, 32);
+strokeWeight(7);
+ellipse(100, 60, 40, 40);
 ellipse(40, 100, 40, 40);
 ellipse(160, 100, 40, 40);
