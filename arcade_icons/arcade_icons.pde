@@ -28,5 +28,17 @@ ellipse(288, 90, 12, 14); //pupils
 ellipse(324, 90, 12, 14);
 
 // Power-up (bottom-left quarter)
-
+stroke(16, 131, 28);
+strokeWeight(7);
+line(110, 210, 130, 285);
+line(110, 210, 80, 285);
+noStroke();
+fill(16, 131, 28);
+ellipse(130, 215, 40, 20);
+fill(219, 38, 38);
+ellipse(80, 300, 60, 60);
+ellipse(135, 310, 60, 60);
+fill(255, 222, 222);
+ellipse(68, 287, 12, 12);
+ellipse(125, 297, 12, 12);
 // My icon (bottom-right quarter)
