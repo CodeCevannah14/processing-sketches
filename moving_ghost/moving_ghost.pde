@@ -1,3 +1,4 @@
+// moving_ghost.pde
 // A ghost that moves, drawn with variables
 // By: your name
 
